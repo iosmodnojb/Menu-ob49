@@ -1,0 +1,16 @@
+{
+  "name": "nova-bcr-single-server",
+  "version": "1.2.0",
+  "description": "NOVA BCR - single server.js Baccarat dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "express": "^4.21.2"
+  }
+}
